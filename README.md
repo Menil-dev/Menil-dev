@@ -76,13 +76,6 @@ More detail on each is on my **[portfolio →](https://portfolio-v1-nine-iota-40
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&perline=10" alt="">
 </p>
 
-### 📈 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Menil-dev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=4d8aeb&icon_color=4d8aeb&text_color=c9d1d9" alt="GitHub stats" height="170">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Menil-dev&hide_border=true&background=0d1117&ring=4d8aeb&fire=4d8aeb&currStreakLabel=c9d1d9&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub streak" height="170">
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4d8aeb,100:222222&height=100&section=footer" alt="">
 </p>
