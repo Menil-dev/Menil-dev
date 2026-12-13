@@ -10,7 +10,6 @@
 <p align="center">
   <a href="https://portfolio-v1-nine-iota-40.vercel.app"><img src="https://img.shields.io/badge/Portfolio-4d8aeb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/menil-dhameliya"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://komarev.com/ghpvc/?username=Menil-dev&style=for-the-badge&color=222222&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
 ---
